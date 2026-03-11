@@ -58,6 +58,62 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "fastapi-rest-api",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Design and implement CRUD REST API endpoints with FastAPI and Pydantic validation.",
+      "path": "assignments/fastapi-rest-api",
+      "dueDate": "2026-03-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
+    },
+    {
+      "id": "text-processing",
+      "title": "Python Text Processing",
+      "description": "Practice file I/O, string operations, and frequency analysis using Python.",
+      "path": "assignments/text-processing",
+      "dueDate": "2026-03-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
+    },
+    {
+      "id": "data-structures",
+      "title": "Data Structures in Python",
+      "description": "Work with lists, dictionaries, sets, and tuples to solve practical problems.",
+      "path": "assignments/data-structures",
+      "dueDate": "2026-03-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "title": "Python Data Visualization",
+      "description": "Use matplotlib or plotly to create charts and graphs with custom styling.",
+      "path": "assignments/data-visualization",
+      "dueDate": "2026-03-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
